@@ -135,7 +135,7 @@ E:\GeminiHome\.gemini\google_accounts.json
 
 无关。
 
-例如你在 `E:\Sln\MingYuan\ggfw`、`E:\Sln\MingYuan\javayxpt_2` 或 `C:\Users\13778` 里运行 `gemini`，只要使用的是同一个 Windows 用户，并且没有为不同 shell 设置不同的 `GEMINI_CLI_HOME`，Gemini CLI 最终都会使用同一份全局登录态：
+例如你在 `D:\aaa`、`D:\bbb` 或 `C:\Users\13778` 里运行 `gemini`，只要使用的是同一个 Windows 用户，并且没有为不同 shell 设置不同的 `GEMINI_CLI_HOME`，Gemini CLI 最终都会使用同一份全局登录态：
 
 ```text
 C:\Users\13778\.gemini\
