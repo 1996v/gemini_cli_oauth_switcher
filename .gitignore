@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Gemini CLI OAuth/session files. These contain account state or tokens.
+.gemini/
+oauth_profiles/
+.switch-backups/
+.current_profile
+oauth_creds.json
+google_accounts.json
+gemini-credentials.json
+mcp-oauth-tokens*.json
+a2a-oauth-tokens*.json
